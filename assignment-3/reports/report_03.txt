@@ -1,0 +1,1 @@
+It would be useful to have a dark mode in the application.
